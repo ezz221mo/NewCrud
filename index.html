@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>CRUD</title>
+</head>
+<body>
+    <!--المشروع-->
+    <div class="containar">
+        <!--عنوان المشروع-->
+        <div class="title">
+            <h3>موقع ادارة منتجات</h3>
+            <p>موقع لادارة المنتجات الالكترونية</p>
+        </div>
+        <!--المدخلات-->
+        <div class="inputs">
+            <div class="title-input">
+            <input id="title" type="text"  placeholder="title">  
+            </div>
+            <!--حساب المنتجات-->
+            <div class="inputs-math">
+            <input onkeyup="total()" id="price" type="number"  placeholder="price">
+            <input onkeyup="total()"   id="ads" type="number"  placeholder="ads">
+            <input onkeyup="total()"  id="taxs" type="number"  placeholder="taxs">
+            <input onkeyup="total()"  id="discount" type="number"  placeholder="discount">
+            <input  type="number" id="count" placeholder="Count">
+            <span id="span"></span>   
+            </div>
+            
+        </div>
+        <!--الاضافة والبحث-->
+        <div class="searchAndBuuton">
+            <div class="search">
+                <input id="catagory" type="text" placeholder="catagory">
+            </div>
+            <button  id="add" class="buuton">Add New Product</button>
+            <button id="RemoveAll" class="buuton">Remove All</button>
+        </div>
+        <!--المخرجات-->
+<div class="outputs">
+    <table id="table">
+        <tr class="head">
+        <th>Id</th>
+        <th>Title</th>
+        <th>Price</th>
+        <th>Ads</th>
+        <th>Taxes</th>
+        <th>Discount</th>
+        <th>Catagory</th>
+        <th>Total</th>
+        <th>Delete</th>
+        <th>Update</th>
+    </tr>
+    </table>
+</div>
+
+
+    <script src="main.js"></script>
+</body>
+</html>

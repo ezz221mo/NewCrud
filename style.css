@@ -1,0 +1,258 @@
+*{
+    padding: 0;
+    margin: 0;
+    font-family: 'Courier New', Courier, monospace;
+}
+body{
+    background-color: rgb(18, 43, 71);
+    color: white;
+    width: 100%;
+    height: 100%;
+}
+.containar{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    border: none;
+}
+.title {
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    border: none;
+    gap: 7px;
+    margin-top: 14px;
+}
+.inputs{
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    width: 100%;
+    border: none;
+}
+.inputs .title-input input{
+    width: 90%;
+    font-size: 17px;
+    background-color: rgba(33, 37, 43, 0.815);
+    font-weight: 700;
+    border: none;
+    border-radius: 50px;
+    color: white;
+    text-align: center;
+    transition: .4s ease;
+}
+.inputs .title-input input:hover{
+    transform: translatey(-4px);
+    width: 80%;
+    
+}
+
+.inputs .inputs-math {
+    display: flex;
+    width: 100%;
+    margin-top: 10px;
+    gap: 6px;
+
+}
+.inputs .inputs-math input {
+    width: 20%;
+    background-color:rgba(38, 53, 70, 0.747);
+    color: #fff;
+    border: none;
+    margin: auto;
+    margin-left: 2px;
+    border-radius: 15px;
+    text-align: center;
+    font-size: 15px;
+    transition: .2s ease;
+}
+.inputs .inputs-math input:hover{
+    transform: translateX(4px);
+    width: 23%;
+}
+.inputs .inputs-math span {
+    background-color: transparent;
+    width: 120px;
+    border-radius: 10px;
+    text-align: center;
+    font-size: 16px;
+    font-weight: 700;
+}
+
+.searchAndBuuton {
+    width:100%;
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    gap: 10px;
+    border: none;
+}
+.searchAndBuuton .search input{
+    width: 90%;
+    font-size: 17px;
+    background-color: rgba(33, 37, 43, 0.815);
+    font-weight: 700;
+    border: none;
+    border-radius: 50px;
+    color: white;
+    text-align: center;
+    transition: .4s ease;
+}
+.searchAndBuuton  button{
+    width: 100%;
+    border-radius:55px;
+    height: 24px;
+    background-color: rgb(75, 48, 100);
+    border: none;
+    cursor: pointer;
+    text-align: center;
+    word-spacing: 140px;
+    color: white;
+    transition: .3s ease;
+}
+.searchAndBuuton .search input:hover{
+    transform: translatey(-4px);
+    width: 80%;
+    
+}
+.searchAndBuuton  button:hover{
+    transform: translatey(6px);
+    word-spacing: 50px;
+}
+.outputs table {
+    width: 100%;
+    border-spacing: 7px 5px; /* 15px بين الأعمدة، 10px بين الصفوف */
+    text-align: center;
+    font-family: Arial, sans-serif;
+}
+
+.outputs th, .outputs td {
+    padding: 8px 2px; /* مسافة داخل الخلايا */
+}
+
+.outputs th {
+    font-weight: bold;
+}
+
+.outputs td button {
+    width: 80px;
+    border-radius:55px;
+    height: 24px;
+    background-color: rgb(75, 48, 100);
+    border: none;
+    cursor: pointer;
+    text-align: center;
+    word-spacing: 140px;
+    color: white;
+    transition: .3s ease;
+}
+
+.outputs td button:hover{
+    background-color: transparent;
+    letter-spacing: 6px;
+}
+#RemoveAll {
+    display: none;
+background-color: rgb(75, 48, 100);
+}
+#RemoveAll:hover{
+background-color: rgb(55, 33, 75);
+letter-spacing: 2px;
+}
+
+/* شاشات أقل من 992px */
+@media (max-width: 992px) {
+    .inputs .inputs-math input {
+        width: 30%;
+    }
+    .inputs .inputs-math input:hover {
+        width: 32%;
+    }
+    .outputs table {
+        font-size: 14px;
+    }
+    .outputs td button {
+        width: 70px;
+    }
+}
+
+/* شاشات أقل من 768px (تابلت) */
+@media (max-width: 768px) {
+    .inputs .inputs-math {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+    .inputs .inputs-math input {
+        width: 45%;
+        margin-bottom: 8px;
+    }
+    .inputs .inputs-math span {
+        width: 100%;
+        margin-top: 5px;
+    }
+    .outputs table {
+        font-size: 12px;
+    }
+    .outputs td button {
+        width: 60px;
+        height: 22px;
+    }
+}
+
+/* شاشات أقل من 576px (موبايل) */
+@media (max-width: 576px) {
+    .title h3 {
+        font-size: 18px;
+    }
+    .title p {
+        font-size: 12px;
+    }
+    .inputs .title-input input,
+    .searchAndBuuton .search input {
+        width: 95%;
+        font-size: 15px;
+    }
+    .inputs .inputs-math {
+        flex-direction: column;
+        align-items: center;
+    }
+    .inputs .inputs-math input {
+        width: 90%;
+        margin-left: 0;
+    }
+    .inputs .inputs-math input:hover {
+        width: 90%;
+    }
+    .inputs .inputs-math span {
+        width: 100%;
+        font-size: 14px;
+    }
+    .searchAndBuuton button {
+        width: 95%;
+        height: 30px;
+    }
+    .outputs table {
+        font-size: 11px;
+    }
+    .outputs td button {
+        width: 55px;
+        height: 22px;
+        font-size: 11px;
+    }
+}
+
+/* شاشات أقل من 420px */
+@media (max-width: 420px) {
+    .outputs table {
+        font-size: 9px;
+    }
+    .outputs td button {
+        width: 50px;
+        height: 20px;
+        font-size: 9px;
+    }
+}
+
+
